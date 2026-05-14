@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html, body {
+    @apply h-full m-0 overflow-hidden;
+  }
+  
+  body {
+    @apply bg-[#020408] text-[#00f2ff] font-mono selection:bg-cyan-500/30 w-full flex flex-col;
+    background-image: 
+      radial-gradient(circle at 50% 50%, #0a1018 0%, #020408 100%),
+      linear-gradient(rgba(0, 242, 255, 0.03) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(0, 242, 255, 0.03) 1px, transparent 1px);
+    background-size: 100% 100%, 32px 32px, 32px 32px;
+  }
+}
+
+.scanline-overlay {
+  @apply absolute top-0 left-0 w-full h-full opacity-20 pointer-events-none;
+  background: linear-gradient(rgba(18,16,16,0) 50%, rgba(0,0,0,0.25) 50%),
+              linear-gradient(90deg, rgba(255,0,0,0.06), rgba(0,255,0,0.02), rgba(0,0,255,0.06));
+  background-size: 100% 2px, 3px 100%;
+}
+
+.holo-border {
+  @apply border border-cyan-500/20 bg-cyan-950/10 backdrop-blur-sm;
+}
+
+.neon-glow-pink {
+  box-shadow: 0 0 15px #ff00ea;
+}
+
+.neon-glow-cyan {
+  box-shadow: 0 0 15px rgba(0, 242, 255, 0.4);
+}
+
+@keyframes pulse-fast {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.3; }
+}
+
+.animate-pulse-fast {
+  animation: pulse-fast 0.8s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+

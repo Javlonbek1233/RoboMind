@@ -1,0 +1,6 @@
+{
+  "name": "RoboMind",
+  "description": "A futuristic AI-powered robot control dashboard with real-time monitoring and voice commands.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["AI Control", "Real-time Analytics", "Voice Interface"]
+}
